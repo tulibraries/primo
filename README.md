@@ -1,4 +1,7 @@
-# Primo [![Build Status](https://travis-ci.org/tulibraries/primo.svg?branch=main)](https://travis-ci.org/tulibraries/primo)
+# Primo
+
+[![Lint and Test](https://github.com/tulibraries/primo/actions/workflows/lint-test.yml/badge.svg?branch=main)](https://github.com/tulibraries/primo/actions/workflows/lint-test.yml)
+[![Coverage Status](https://coveralls.io/repos/github/tulibraries/primo/badge.svg?branch=main)](https://coveralls.io/github/tulibraries/primo?branch=main)
 
 A client that wraps the Primo PNX REST API. The primary motivator for this
 wrapper is to set up the authentication against the Primo PNX server in a

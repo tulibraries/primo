@@ -137,6 +137,8 @@ GEM
       racc
     ruby-progressbar (1.13.0)
     shellany (0.0.1)
+    simplecov (1.3.2)
+    simplecov-lcov (0.9.0)
     thor (1.5.0)
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
@@ -172,6 +174,8 @@ DEPENDENCIES
   rake
   rspec
   rubocop
+  simplecov
+  simplecov-lcov
   vcr
   webmock
 
@@ -248,6 +252,8 @@ CHECKSUMS
   rubocop-ast (1.53.0) sha256=027984d28485d6502ae4c72f9341080f54f538599f5dbb54f81875a4ddcad574
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   shellany (0.0.1) sha256=0e127a9132698766d7e752e82cdac8250b6adbd09e6c0a7fbbb6f61964fedee7
+  simplecov (1.3.2) sha256=2a22ec1759f1b8db60881a2e038758956fc69ef93ed669be0bde0678de6d0e85
+  simplecov-lcov (0.9.0) sha256=7a77a31e200a595ed4b0249493056efd0c920601f53d2ef135ca34ee796346cd
   thor (1.5.0) sha256=e3a9e55fe857e44859ce104a84675ab6e8cd59c650a49106a05f55f136425e73
   unicode-display_width (3.3.0) sha256=4b7aa66a4b11db50f6f7e98411215cd0dd10eaecb665d36eec5bcacb3fa0b613
   unicode-emoji (4.3.0) sha256=11c02fa73290378c066bb0562cd4c87d8e1b706fbbe0059ca12746a4244de8ce
